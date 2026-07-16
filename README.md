@@ -33,3 +33,7 @@ version-b-ai-assisted/
 | Code Quality | Standard | Improved |
 | Error Handling | Basic | Better |
 | Maintainability | Moderate | High |
+
+## Author
+
+Sanjula Rathnayaka
